@@ -20,7 +20,7 @@ week.
 7. [Reading a listing](lessons/lesson-07-reading-a-listing.html) — what photos hide, disclosures, days on market
 8. [Open houses: what to look at and ask](lessons/lesson-08-open-houses.html) — what to look at, what to ask, red flags
 9. [Comps: how to tell if a price is real](lessons/lesson-09-comps.html) — how to tell if a price is real
-10. Offers and Bay Area bidding dynamics
+10. [Offers and Bay Area bidding](lessons/lesson-10-offers-and-bidding.html) — price, contingencies, escalation clauses, Bay Area bidding dynamics
 11. Inspections and disclosures
 12. Escrow to closing
 13. After closing: Prop 13, insurance, maintenance reserves
