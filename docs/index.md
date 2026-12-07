@@ -5,7 +5,8 @@ title: Homebuyer
 
 A 14-week course from zero to buy-box: sizing a budget, mortgages, searching
 South Bay / Peninsula neighborhoods, offers, and closing. One short lesson a
-week.
+week. Every lesson is a case study: a real Bay Area house or sale to judge
+first, then the analysis.
 
 [Full syllabus](syllabus.html)
 
@@ -21,7 +22,7 @@ week.
 8. [Open houses: what to look at and ask](lessons/lesson-08-open-houses.html) — what to look at, what to ask, red flags
 9. [Comps: how to tell if a price is real](lessons/lesson-09-comps.html) — how to tell if a price is real
 10. [Offers and Bay Area bidding](lessons/lesson-10-offers-and-bidding.html) — price, contingencies, escalation clauses, Bay Area bidding dynamics
-11. Inspections and disclosures
-12. Escrow to closing
-13. After closing: Prop 13, insurance, maintenance reserves
-14. Your personal buy-box
+11. [Inspections and disclosures](lessons/lesson-11-inspections-and-disclosures.html) — what actually kills deals
+12. [Escrow to closing](lessons/lesson-12-escrow-to-closing.html) — timeline and who does what
+13. [After closing: Prop 13, insurance, maintenance reserves](lessons/lesson-13-after-closing.html) — Prop 13, insurance, maintenance reserves
+14. [Your personal buy-box](lessons/lesson-14-your-personal-buy-box.html) — budget + criteria, the targeted search goes live
