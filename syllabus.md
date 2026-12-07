@@ -1,5 +1,12 @@
 # Syllabus — 14 weekly lessons
 
+Format (rewritten December 2026): every lesson is a case study. A brief
+principle, then a real Bay Area house or sale to judge *first* — you commit
+to an answer before the analysis — then the analysis, a comparison where
+useful, and one real-world thing to try that week. Later lessons revisit
+earlier principles. One house — 378 E Duane Ave, Sunnyvale, $1,999,000 —
+runs through lessons 1–5 so the money arc is learned on a single example.
+
 ## Arc 1 — The money (lessons 1–5)
 1. Sizing your budget: the affordability math (28/36 rule, PITI, cash to close)
 2. Down payment: how much, where it comes from, PMI
