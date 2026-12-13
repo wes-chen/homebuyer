@@ -26,3 +26,7 @@ first, then the analysis.
 12. [Escrow to closing](lessons/lesson-12-escrow-to-closing.html) — timeline and who does what
 13. [After closing: Prop 13, insurance, maintenance reserves](lessons/lesson-13-after-closing.html) — Prop 13, insurance, maintenance reserves
 14. [Your personal buy-box](lessons/lesson-14-your-personal-buy-box.html) — budget + criteria, the targeted search goes live
+
+---
+
+[← More tools](/tools)
